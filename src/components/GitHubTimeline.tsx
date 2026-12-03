@@ -19,7 +19,7 @@ export default function GitHubTimeline({ username }: Props) {
       >
         <div className="flex items-center justify-center gap-3 border-b border-card-border pb-4">
 
-          <div className="rounded-lg bg-emerald-500/10 p-2.5 text-emerald-400 shadow-sm ring-1 ring-emerald-400/15">
+          <div className="rounded-lg bg-cyan-500/10 p-2.5 text-cyan-400 shadow-sm ring-1 ring-cyan-400/15">
 
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -47,7 +47,7 @@ export default function GitHubTimeline({ username }: Props) {
 function ContributionsCalendar({ username }: { username?: string }) {
   const envUser = process.env.NEXT_PUBLIC_GITHUB_USERNAME;
   const user = username || envUser;
-  const chartUrl = `https://ghchart.rshah.org/22c55e/${user}`;
+  const chartUrl = `https://ghchart.rshah.org/22d3ee/${user}`;
   const fallbackUrl = `https://github.com/users/${user}/contributions`;
   const [src, setSrc] = useState(chartUrl);
   const [triedFallback, setTriedFallback] = useState(false);

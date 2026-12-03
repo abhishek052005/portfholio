@@ -95,7 +95,7 @@ export default function Navbar() {
               <a
                 href="/abhishek's_resume.pdf"
                 download="abhishek's_resume.pdf"
-                className="flex items-center gap-1.5 px-4 py-2 text-[10px] font-bold rounded-full bg-primary hover:bg-primary-hover text-white transition-all duration-200 shadow-md"
+                className="flex items-center gap-1.5 px-4 py-2 text-[10px] font-bold rounded-full bg-primary hover:bg-primary-hover text-primary-foreground transition-all duration-200 shadow-md"
               >
                 <FileDown className="w-3.5 h-3.5" />
                 Resume
@@ -151,7 +151,7 @@ export default function Navbar() {
                   <a
                     href="/abhishek's_resume.pdf"
                     download="abhishek's_resume.pdf"
-                    className="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white font-bold text-xs text-center transition shadow-md"
+                    className="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-primary-foreground font-bold text-xs text-center transition shadow-md"
                   >
                     <FileDown className="w-4 h-4" />
                     Download Resume

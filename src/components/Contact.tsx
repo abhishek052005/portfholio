@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Send, Loader2, CheckCircle2 } from "lucide-react";
+import { Mail, Send, Loader2, CheckCircle2, MessageCircle } from "lucide-react";
 import confetti from "canvas-confetti";
 
 interface FormState {
@@ -104,6 +104,14 @@ export default function Contact() {
       href: "mailto:abhishektiwari8134@gmail.com",
       icon: <Mail className="w-5 h-5 text-primary" />,
       actionText: "Send email",
+    },
+    
+    {
+      name: "WhatsApp Contact",
+      value: "+91 8237788644",
+      href: "https://wa.me/918237788644",
+      icon: <MessageCircle className="w-5 h-5 text-primary" />,
+      actionText: "Chat on WhatsApp",
     },
     {
       name: "LinkedIn Professional",
@@ -292,7 +300,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-primary hover:bg-primary-hover text-white text-sm font-semibold transition-all duration-200 shadow-md shadow-primary/20 disabled:opacity-75 disabled:cursor-not-allowed hover:translate-y-[-1px] active:translate-y-0 cursor-pointer"
+                  className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-primary hover:bg-primary-hover text-primary-foreground text-sm font-semibold transition-all duration-200 shadow-md shadow-primary/20 disabled:opacity-75 disabled:cursor-not-allowed hover:translate-y-[-1px] active:translate-y-0 cursor-pointer"
                 >
                   {isSubmitting ? (
                     <>

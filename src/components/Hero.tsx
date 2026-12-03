@@ -101,7 +101,7 @@ export default function Hero() {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight"
               >
-                <span className="bg-gradient-to-r from-primary via-emerald-400 to-accent bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-primary via-cyan-300 to-accent bg-clip-text text-transparent">
                   Abhishek Tiwari
                 </span>
               </motion.h1>
@@ -153,7 +153,7 @@ export default function Hero() {
               <a
                 href="#contact"
                 onClick={handleScrollToContact}
-                className="flex items-center gap-2 px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-all duration-200 shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:translate-y-[-2px] cursor-pointer"
+                className="flex items-center gap-2 px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-primary-foreground text-xs font-bold transition-all duration-200 shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:translate-y-[-2px] cursor-pointer"
               >
                 Hire Me
                 <ArrowRight className="w-4 h-4" />

@@ -1,35 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafdfc;
-  --foreground: #0b1a16; /* deep teal-slate */
-  --card-bg: rgba(255, 255, 255, 0.65);
-  --card-border: rgba(204, 224, 218, 0.7);
-  --primary: #059669; /* emerald-600 */
-  --primary-glow: rgba(5, 150, 105, 0.15);
-  --primary-hover: #047857;
-  --accent: #d97706; /* amber-600 */
-  --accent-glow: rgba(217, 119, 6, 0.15);
-  --muted: #4b6b60; /* soft green-slate */
-  --nav-bg: rgba(250, 253, 252, 0.75);
-  --selection-bg: rgba(5, 150, 105, 0.2);
-  --grid-color: rgba(5, 150, 105, 0.03);
+  --background: #f2f8fb;
+  --foreground: #08171e;
+  --card-bg: rgba(255, 255, 255, 0.88);
+  --card-border: rgba(161, 204, 220, 0.72);
+  --primary: #096b90;
+  --primary-foreground: #ffffff;
+  --primary-glow: rgba(9, 107, 144, 0.2);
+  --primary-hover: #042b44;
+  --accent: #71b7d5;
+  --accent-glow: rgba(113, 183, 213, 0.18);
+  --muted: #4c6672;
+  --nav-bg: rgba(242, 248, 251, 0.9);
+  --selection-bg: rgba(113, 183, 213, 0.28);
+  --grid-color: rgba(4, 43, 68, 0.045);
 }
 
 .dark {
-  --background: #010c0a; /* very dark forest-teal */
-  --foreground: #ecfdf5; /* emerald-50 */
-  --card-bg: rgba(6, 20, 17, 0.55); /* dark green-slate */
-  --card-border: rgba(16, 44, 38, 0.6);
-  --primary: #10b981; /* emerald-500 */
-  --primary-glow: rgba(16, 185, 129, 0.25);
-  --primary-hover: #059669;
-  --accent: #f59e0b; /* amber-500 */
-  --accent-glow: rgba(245, 158, 11, 0.25);
-  --muted: #8ba29a; /* soft forest-gray */
-  --nav-bg: rgba(1, 12, 10, 0.75);
-  --selection-bg: rgba(16, 185, 129, 0.3);
-  --grid-color: rgba(16, 185, 129, 0.02);
+  --background: #08171e;
+  --foreground: #e8f3f7;
+  --card-bg: rgba(8, 39, 54, 0.9);
+  --card-border: rgba(113, 183, 213, 0.24);
+  --primary: #71b7d5;
+  --primary-foreground: #08171e;
+  --primary-glow: rgba(113, 183, 213, 0.24);
+  --primary-hover: #a1ccdc;
+  --accent: #a1ccdc;
+  --accent-glow: rgba(161, 204, 220, 0.2);
+  --muted: #a5bbc4;
+  --nav-bg: rgba(8, 23, 30, 0.9);
+  --selection-bg: rgba(113, 183, 213, 0.3);
+  --grid-color: rgba(161, 204, 220, 0.04);
 }
 
 @theme {
@@ -38,6 +40,7 @@
   --color-card-bg: var(--card-bg);
   --color-card-border: var(--card-border);
   --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
   --color-primary-glow: var(--primary-glow);
   --color-primary-hover: var(--primary-hover);
   --color-accent: var(--accent);
@@ -96,7 +99,7 @@
 
 /* Background grid pattern */
 .grid-bg {
-  background-size: 40px 40px;
+  background-size: 56px 56px;
   background-image: 
     linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);

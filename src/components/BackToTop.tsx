@@ -37,7 +37,7 @@ export default function BackToTop() {
           whileHover={{ scale: 1.1, translateY: -2 }}
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 p-3 rounded-full bg-primary hover:bg-primary-hover text-white shadow-lg glass z-40 cursor-pointer"
+          className="fixed bottom-6 right-6 p-3 rounded-full bg-primary hover:bg-primary-hover text-primary-foreground shadow-lg glass z-40 cursor-pointer"
           aria-label="Back to top"
         >
           <ArrowUp className="w-5 h-5" />

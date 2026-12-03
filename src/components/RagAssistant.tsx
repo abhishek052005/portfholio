@@ -66,7 +66,7 @@ export default function RagAssistant() {
             <MessageCircle className="h-4 w-4 shrink-0 text-primary" />
             <input value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="Ask about my projects..." aria-label="Ask the RAG assistant a question" className="min-w-0 flex-1 bg-transparent py-2.5 text-sm text-foreground outline-none placeholder:text-muted/70" />
           </div>
-          <button type="submit" disabled={isLoading || !question.trim()} className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-xs font-bold text-white transition hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-50">
+          <button type="submit" disabled={isLoading || !question.trim()} className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-xs font-bold text-primary-foreground transition hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-50">
             <Send className="h-4 w-4" />
             Ask
           </button>
@@ -88,7 +88,7 @@ export default function RagAssistant() {
 
             <div className="min-h-48 flex-1 space-y-3 overflow-y-auto p-4">
               {messages.map((message, index) => (
-                <div key={`${message.role}-${index}`} className={`max-w-[88%] whitespace-pre-line rounded-2xl px-3 py-2.5 text-sm leading-6 ${message.role === "user" ? "ml-auto bg-primary text-white" : "border border-card-border bg-background/60 text-foreground"}`}>
+                <div key={`${message.role}-${index}`} className={`max-w-[88%] whitespace-pre-line rounded-2xl px-3 py-2.5 text-sm leading-6 ${message.role === "user" ? "ml-auto bg-primary text-primary-foreground" : "border border-card-border bg-background/60 text-foreground"}`}>
                   {message.content}
                 </div>
               ))}
@@ -97,7 +97,7 @@ export default function RagAssistant() {
 
             <form onSubmit={handleSubmit} className="flex gap-2 border-t border-card-border p-3">
               <input value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="Continue the conversation..." aria-label="Continue the conversation" autoFocus className="min-w-0 flex-1 rounded-xl border border-card-border bg-background/60 px-3 py-2.5 text-sm text-foreground outline-none placeholder:text-muted/70 focus:border-primary" />
-              <button type="submit" disabled={isLoading || !question.trim()} aria-label="Send message" className="rounded-xl bg-primary p-2.5 text-white transition hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-50">
+              <button type="submit" disabled={isLoading || !question.trim()} aria-label="Send message" className="rounded-xl bg-primary p-2.5 text-primary-foreground transition hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-50">
                 <Send className="h-4 w-4" />
               </button>
             </form>

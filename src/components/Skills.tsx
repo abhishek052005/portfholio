@@ -252,7 +252,7 @@ function SkillLogo({ skill }: { skill: Skill }) {
         role="img"
         aria-label={`${skill.name} logo`}
         className="h-7 w-7"
-        fill={skill.color ?? "currentColor"}
+        fill="var(--primary)"
       >
         <path d={skill.icon.path} />
       </svg>
@@ -263,7 +263,7 @@ function SkillLogo({ skill }: { skill: Skill }) {
     <span
       className="text-xs font-black tracking-tight"
       style={{
-        color: skill.color ?? "currentColor",
+        color: "var(--primary)",
       }}
       aria-hidden="true"
     >
