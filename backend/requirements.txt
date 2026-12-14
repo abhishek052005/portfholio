@@ -2,7 +2,4 @@ fastapi
 uvicorn[standard]
 python-dotenv
 openai
-langchain-community
-langchain-text-splitters
-scikit-learn
 pydantic

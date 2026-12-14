@@ -8,31 +8,35 @@ import Footer from "@/components/Footer";
 import ScrollProgress from "@/components/ScrollProgress";
 import BackToTop from "@/components/BackToTop";
 import LoadingScreen from "@/components/LoadingScreen";
+import NeuralBackground from "@/components/NeuralBackground";
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen">
-      {/* Premium Loading Entrance Overlay */}
+    <div className="relative flex flex-col min-h-screen bg-background">
+      {/* Interactive Neural Network & Cursor Spotlight Background */}
+      <NeuralBackground />
+
+      {/* Entrance Overlay */}
       <LoadingScreen />
-      
+
       {/* Scroll indicator bar at the top */}
       <ScrollProgress />
-      
+
       {/* Sticky header navigation */}
       <Navbar />
-      
+
       {/* Main content sections */}
-      <main className="flex-1">
+      <main className="relative z-10 flex-1">
         <Hero />
         <About />
         <Skills />
         <Projects />
         <Contact />
       </main>
-      
+
       {/* Site map and copyright */}
       <Footer />
-      
+
       {/* Floating button back-to-top */}
       <BackToTop />
     </div>

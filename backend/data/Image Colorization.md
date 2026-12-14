@@ -1,14 +1,20 @@
-## Image Colorization
+---
+doc_type: project
+project_id: image-colorization
+project_name: Image Colorization
+aliases: Image Colorization, Grayscale Colorization
+category: Computer Vision / Deep Learning
+---
 
-Category:
-Computer Vision / Deep Learning
+# Image Colorization
 
-Description:
-A deep learning project exploring automatic colorization of grayscale images.
-priority:4
-Technologies:
+Category: Computer Vision / Deep Learning
 
-Python
-TensorFlow
-Computer Vision
-Deep Learning
+## Overview
+A deep learning computer vision project exploring automatic colorization of grayscale images using TensorFlow neural network architectures.
+
+## Technologies Used
+- Python
+- TensorFlow
+- Computer Vision
+- Deep Learning

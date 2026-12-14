@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 
 type Props = {
@@ -49,13 +49,8 @@ function ContributionsCalendar({ username }: { username?: string }) {
   const user = username || envUser;
   const chartUrl = `https://ghchart.rshah.org/22d3ee/${user}`;
   const fallbackUrl = `https://github.com/users/${user}/contributions`;
-  const [src, setSrc] = useState(chartUrl);
-  const [triedFallback, setTriedFallback] = useState(false);
-
-  useEffect(() => {
-    setSrc(chartUrl);
-    setTriedFallback(false);
-  }, [chartUrl]);
+  const [fallbackUser, setFallbackUser] = useState<string | null>(null);
+  const src = fallbackUser === user ? fallbackUrl : chartUrl;
 
   if (!user) {
     return (
@@ -77,9 +72,8 @@ function ContributionsCalendar({ username }: { username?: string }) {
             className="block h-auto w-[860px] max-w-full rounded-sm"
             loading="lazy"
             onError={() => {
-              if (!triedFallback) {
-                setSrc(fallbackUrl);
-                setTriedFallback(true);
+              if (user && fallbackUser !== user) {
+                setFallbackUser(user);
               }
             }}
           />

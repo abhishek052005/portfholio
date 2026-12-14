@@ -23,12 +23,15 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-card-border bg-background py-12 relative overflow-hidden">
+    <footer className="border-t border-card-border bg-card-surface/40 backdrop-blur-md py-12 relative overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent"
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
-        
         {/* Left Branding */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left gap-1.5">
-          <span className="text-base font-extrabold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+          <span className="text-base font-extrabold bg-gradient-to-r from-primary via-foreground to-accent bg-clip-text text-transparent">
             Abhishek Tiwari
           </span>
           <p className="text-xs text-muted">Data Scientist and ML Engineer</p>
@@ -61,7 +64,7 @@ export default function Footer() {
               href="https://github.com/abhishek052005"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-muted hover:text-primary transition-colors cursor-pointer"
+              className="p-2 rounded-lg border border-card-border bg-card-surface/70 text-muted hover:text-primary hover:border-primary/45 transition-all cursor-pointer"
               aria-label="GitHub"
             >
               <GithubIcon className="w-4 h-4" />
@@ -70,26 +73,25 @@ export default function Footer() {
               href="https://www.linkedin.com/in/abhishek-tiwari-795356381/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-muted hover:text-primary transition-colors cursor-pointer"
+              className="p-2 rounded-lg border border-card-border bg-card-surface/70 text-muted hover:text-primary hover:border-primary/45 transition-all cursor-pointer"
               aria-label="LinkedIn"
             >
               <LinkedinIcon className="w-4 h-4" />
             </a>
             <a
               href="mailto:abhishektiwari8134@gmail.com"
-              className="text-muted hover:text-primary transition-colors cursor-pointer"
+              className="p-2 rounded-lg border border-card-border bg-card-surface/70 text-muted hover:text-primary hover:border-primary/45 transition-all cursor-pointer"
               aria-label="Email"
             >
               <Mail className="w-4 h-4" />
             </a>
           </div>
-          
-          <p className="text-[10px] text-muted text-center md:text-right leading-relaxed">
+
+          <p className="text-[11px] text-muted text-center md:text-right leading-relaxed">
             &copy; {currentYear} Abhishek Tiwari. All rights reserved. <br className="sm:hidden" />
-            Built with Next.js 15, Tailwind, & Framer Motion.
+            Built with Next.js, Tailwind CSS &amp; Framer Motion.
           </p>
         </div>
-
       </div>
     </footer>
   );

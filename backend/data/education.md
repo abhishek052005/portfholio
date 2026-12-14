@@ -1,13 +1,17 @@
-# Education
+---
+doc_type: education
+---
 
-Degree:
-B.E. Artificial Intelligence and Machine Learning Engineering
-cgpa:8
-College:
-Universal College of Engineering
+# Education & Certifications
 
-University:
-University of Mumbai
+## Education
+- **Degree:** Bachelor of Engineering (B.E.) in Artificial Intelligence and Machine Learning
+- **College:** Universal College of Engineering, Maharashtra, India
+- **University:** University of Mumbai
+- **Duration:** August 2023 – July 2027 (Final-year student)
+- **CGPA:** 8 / 10
 
-Current status:
-Final-year student
+## Certifications
+- **Neural network with Python** — Vois
+- **Building neural network with Keras** — Vois
+- **Data Manipulation with Pandas** — DataCamp
