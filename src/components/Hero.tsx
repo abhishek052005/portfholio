@@ -235,7 +235,7 @@ export default function Hero() {
                 <LinkedinIcon className="w-4.5 h-4.5" />
               </a>
               <a
-                href="mailto:abhishektiwari8134@gmail.com"
+                href="mailto:dev.abhishek965@gmail.com"
                 className="p-2.5 rounded-xl border border-card-border bg-card-surface/80 hover:border-primary/60 text-muted hover:text-primary hover:shadow-[0_0_20px_-4px_rgba(34,211,238,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
                 aria-label="Email"
               >

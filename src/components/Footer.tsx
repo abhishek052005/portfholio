@@ -79,7 +79,7 @@ export default function Footer() {
               <LinkedinIcon className="w-4 h-4" />
             </a>
             <a
-              href="mailto:abhishektiwari8134@gmail.com"
+              href="mailto:dev.abhishek965@gmail.com"
               className="p-2 rounded-lg border border-card-border bg-card-surface/70 text-muted hover:text-primary hover:border-primary/45 transition-all cursor-pointer"
               aria-label="Email"
             >

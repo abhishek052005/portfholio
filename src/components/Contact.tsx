@@ -47,7 +47,7 @@ export default function Contact() {
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText("abhishektiwari8134@gmail.com");
+      await navigator.clipboard.writeText("dev.abhishek965@gmail.com");
       setCopiedEmail(true);
       setTimeout(() => setCopiedEmail(false), 2200);
     } catch {
@@ -112,8 +112,8 @@ export default function Contact() {
   const contactDetails = [
     {
       name: "Email Address",
-      value: "abhishektiwari8134@gmail.com",
-      href: "mailto:abhishektiwari8134@gmail.com",
+      value: "dev.abhishek965@gmail.com",
+      href: "mailto:dev.abhishek965@gmail.com",
       icon: <Mail className="w-5 h-5 text-primary" />,
       actionText: "Send email",
     },
@@ -218,7 +218,7 @@ export default function Contact() {
               {copiedEmail ? (
                 <>
                   <Check className="w-4 h-4 text-primary" />
-                  <span className="text-primary">Copied abhishektiwari8134@gmail.com</span>
+                  <span className="text-primary">Copied dev.abhishek965@gmail.com</span>
                 </>
               ) : (
                 <>

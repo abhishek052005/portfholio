@@ -320,7 +320,7 @@ INTENT_EXPANSIONS: list[tuple[tuple[str, ...], str]] = [
     ),
     (
         ("contact", "email", "mail", "phone", "whatsapp", "number", "reach", "linkedin", "github", "resume", "cv", "location", "where", "mumbai"),
-        "Contact Information Email abhishektiwari8134@gmail.com WhatsApp +91 8237788644 GitHub LinkedIn Mumbai Resume",
+        "Contact Information Email dev.abhishek965@gmail.com WhatsApp +91 8237788644 GitHub LinkedIn Mumbai Resume",
     ),
 ]
 
